@@ -1,0 +1,7 @@
+ucuslar = [12, 18]
+
+yeni = int(input("Yeni uçuş süresi (dk): "))
+ucuslar.append(yeni)
+
+print("Uçuş listesi:", ucuslar)
+print("Toplam uçuş sayısı:", len(ucuslar))
